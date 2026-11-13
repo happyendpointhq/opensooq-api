@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "total": 41,
+    "count_label": "41",
+    "page": 1,
+    "per_page": 30,
+    "pages": 2,
+    "listings": [
+      {
+        "posted_at": "20 hours ago",
+        "expired_at": "14-11-2026",
+        "highlights": "Kia » Niro » 2,019 » Used",
+        "booleans": [],
+        "image_uri": "74/a9/74a910a74c843bf9695b088205c1241a6e8c0f59f60e02dfad12b3996c2028fe.jpg",
+        "shop_logo_uri": null,
+        "title": "كيا نيرو 2019 هايبرد فحص كامل استخدام شخصي مميزة بحالة الوكالة",
+        "image_count": 30,
+        "has_360": 0,
+        "has_video": 1,
+        "has_youtube": 0,
+        "has_reels": 1,
+        "price_amount": "14,300 JOD",
+        "price_currency_iso": "JOD",
+        "city_id": "60",
+        "city_label": "Irbid",
+        "nhood_id": "7013",
+        "nhood_label": "Petra Street",
+        "cat1_code": "Autos",
+        "cat1_label": "Autos",
+        "cat1_uri": "cars",
+        "cat2_code": "CarsForSale",
+        "cat2_label": "Cars For Sale",
+        "cat2_uri": "cars-for-sale",
+        "post_badges": [
+          "add_on_chat"
+        ],
+        "verification_level_i": 2,
+        "kilometers_Cars_value_i": "121000",
+        "has_phone": 1,
+        "id": 288670066,
+        "city_reporting": "Irbid",
+        "nhood_reporting": "Petra Street",
+        "user_target_type": "free",
+        "images": [
+          "/previews/{size}/74/a9/74a910a74c843bf9695b088205c1241a6e8c0f59f60e02dfad12b3996c2028fe.jpg.jpg",
+          "/previews/{size}/e1/ef/e1ef29c548e0b7224a7db487c9c462dd9503dc10c6e96fc303ae3a638fe1f992.jpg.jpg"
+        ],
+        "shop_name": null,
+        "units_obj": {},
+        "cps": [
+          "Used ",
+          "Kia "
+        ],
+        "new_cps": [
+          "ConditionUsed/Used ",
+          "Kilometers_Cars/121000 km"
+        ],
+        "highlightsObject": {
+          "ConditionUsed": [
+            {
+              "id": 4643,
+              "field_id": 83,
+              "value": "Used",
+              "label": "Used"
+            }
+          ],
+          "car_make": [
+            {
+              "id": 24891,
+              "field_id": 875,
+              "value": "Kia",
+              "label": "Kia"
+            }
+          ],
+          "car_model": [
+            {
+              "id": 26437,
+              "field_id": 877,
+              "value": "Niro",
+              "label": "Niro"
+            }
+          ],
+          "car_trim": [
+            {
+              "id": 32007,
+              "field_id": 879,
+              "value": "Niro EX",
+              "label": "EX"
+            }
+          ],
+          "Car_Year": [
+            {
+              "id": 8159,
+              "field_id": 9,
+              "value": "2019",
+              "label": "2019"
+            }
+          ],
+          "Kilometers_Cars": [
+            {
+              "id": 4623,
+              "field_id": 81,
+              "value": "120000 - 129999",
+              "label": "120,000 - 129,999"
+            }
+          ],
+          "Cars_body_types": [
+            {
+              "id": 7694,
+              "field_id": 346,
+              "value": "SUV",
+              "label": "SUV"
+            }
+          ]
+        },
+        "starCps": [
+          {
+            "label": "2019",
+            "icon": "https://opensooqui2.os-cdn.com/api/apiV/android/{size}/icons/star_cps/year.webp",
+            "icon_url": "https://opensooqui2.os-cdn.com/api/apiV/android/xxh/icons/star_cps/year.webp"
+          },
+          {
+            "label": "Kia",
+            "icon": "https://opensooqui2.os-cdn.com/api/apiV/android/{size}/icons/star_cps/make_mode_trim.webp",
+            "icon_url": "https://opensooqui2.os-cdn.com/api/apiV/android/xxh/icons/star_cps/make_mode_trim.webp"
+          }
+        ],
+        "ai_tags": [
+          "section: marketplace",
+          "category: vehicles"
+        ],
+        "reels": [
+          {
+            "id": "1634326258",
+            "mime_type": "video/mp4",
+            "uri": "04/d1/04d18464f3d35a60dbab783b177646b190ec9d68.mp4",
+            "video_url": "https://opensooq-video.os-cdn.com/processed/v1/04/d1/04d18464f3d35a60dbab783b177646b190ec9d68.mp4",
+            "thumbnail_url": "https://opensooq-imagesv2.os-cdn.com/previews/1024x0/04/d1/04d18464f3d35a60dbab783b177646b190ec9d68.mp4.preview.jpg.jpg"
+          }
+        ],
+        "is_active": true,
+        "masked_description": "KIA NIRO HYBRID       موديل : 2019    فحص : 7جيد و لا ملاحظة   الإضافات :   تحديد مسرب     مانع تصادم    بصمة فتح وتشغيل    شاشة…",
+        "subtitle": "2019 Kia Niro EX",
+        "post_url": "/search/288670066",
+        "addons": {},
+        "listing_status": "reposted",
+        "currentPaidFeature": "1",
+        "listing_audience": null,
+        "inserted_date": "2026-10-15",
+        "verification_level": 2,
+        "verification_tag": null,
+        "listing_url": "https://jo.opensooq.com/en/search/288670066",
+        "image_urls": [
+          "https://opensooq-imagesv2.os-cdn.com/previews/1024x0/74/a9/74a910a74c843bf9695b088205c1241a6e8c0f59f60e02dfad12b3996c2028fe.jpg.jpg",
+          "https://opensooq-imagesv2.os-cdn.com/previews/1024x0/e1/ef/e1ef29c548e0b7224a7db487c9c462dd9503dc10c6e96fc303ae3a638fe1f992.jpg.jpg"
+        ],
+        "main_image_url": "https://opensooq-imagesv2.os-cdn.com/previews/1024x0/74/a9/74a910a74c843bf9695b088205c1241a6e8c0f59f60e02dfad12b3996c2028fe.jpg.jpg",
+        "shop_logo_url": null
+      }
+    ]
+  }
+}

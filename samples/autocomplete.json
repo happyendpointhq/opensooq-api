@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "data": {
+    "query": "camry",
+    "suggestions": [
+      {
+        "label": "Search all results for camry",
+        "highlighted_text": [],
+        "uri": "find?search=true&term=camry",
+        "type": "keyword",
+        "count": 483,
+        "count_label": "483",
+        "search_params": {
+          "query": "camry"
+        },
+        "url": "https://jo.opensooq.com/en/find?search=true&term=camry"
+      },
+      {
+        "label": "Toyota - *Camry*",
+        "highlighted_text": [
+          "Autos",
+          "Cars For Sale"
+        ],
+        "uri": "cars/cars-for-sale/toyota/camry",
+        "type": "taxonomy",
+        "count": 397,
+        "count_label": "397",
+        "search_params": {
+          "category_id": 1775,
+          "subcategory_id": 1777,
+          "facets": "car_make:24985;car_model:27841"
+        },
+        "url": "https://jo.opensooq.com/en/cars/cars-for-sale/toyota/camry"
+      },
+      {
+        "label": "Toyota - *Camry*",
+        "highlighted_text": [
+          "Autos",
+          "Autos for Rent",
+          "Car Rental"
+        ],
+        "uri": "cars/car-rental/toyota/camry",
+        "type": "taxonomy",
+        "count": 16,
+        "count_label": "16",
+        "search_params": {
+          "category_id": 1775,
+          "subcategory_id": 1779,
+          "facets": "car_make:24985;car_model:27841"
+        },
+        "url": "https://jo.opensooq.com/en/cars/car-rental/toyota/camry"
+      }
+    ]
+  }
+}

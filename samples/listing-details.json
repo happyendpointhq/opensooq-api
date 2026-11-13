@@ -1,0 +1,172 @@
+{
+  "success": true,
+  "data": {
+    "listing_id": 252722253,
+    "country": "jo",
+    "status": "live",
+    "is_listing_live": true,
+    "type": "listing",
+    "listing_url": "https://jo.opensooq.com/en/search/252722253",
+    "title": "استأجر مكتبك من عنا ورخصة المهن مجانيه اتركها علينا",
+    "subtitle": null,
+    "description": {
+      "title": "Description",
+      "isTitleUserInput": false,
+      "content": "مكتب للايجار تمكنك من اصدار رخصة مهن قانونية \nيوجد عقود شهرية وسنوية وعلى دفعات",
+      "tags": []
+    },
+    "price_text": "300 JOD",
+    "prices": [
+      {
+        "key": "JOD",
+        "price": "300",
+        "currencyLabel": "JOD",
+        "currencyLongLabel": "Jordanian Dinar",
+        "currencyId": 10
+      }
+    ],
+    "highlights": [
+      "Area: (removed) m2",
+      "Furnished",
+      "Ground Floor"
+    ],
+    "starCps": [
+      {
+        "icon": "https://opensooqui2.os-cdn.com/api/apiV/android/{size}/icons/star_cps/area.webp",
+        "label": "Area: (removed) m2",
+        "icon_url": "https://opensooqui2.os-cdn.com/api/apiV/android/xxh/icons/star_cps/area.webp"
+      },
+      {
+        "icon": "https://opensooqui2.os-cdn.com/api/apiV/android/{size}/icons/star_cps/furnished.webp",
+        "label": "Furnished",
+        "icon_url": "https://opensooqui2.os-cdn.com/api/apiV/android/xxh/icons/star_cps/furnished.webp"
+      }
+    ],
+    "category_id": 8035,
+    "subcategory_id": 16739,
+    "category_reporting_name": "RealEstateForRent",
+    "subcategory_reporting_name": "property_rent_commercial_Offices",
+    "subcategory_url": "property/offices-for-rent",
+    "city_id": 59,
+    "neighborhood_id": 6831,
+    "city_reporting_name": "Amman",
+    "neighborhood_reporting_name": "Jabal Amman",
+    "location_title": "Jabal Amman, Amman",
+    "lat": 0,
+    "lng": 0,
+    "attributes": [
+      {
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "label": "Lister Type",
+            "value": "Landlord",
+            "type": "normal",
+            "fieldName": "AreYouOwner",
+            "reporting_value_label": "Landlord",
+            "value_id": 18399
+          },
+          {
+            "label": "Area",
+            "value": null,
+            "type": "normal",
+            "fieldName": "Surface",
+            "reporting_value_label": null,
+            "value_id": null
+          },
+          {
+            "label": "Furnished?",
+            "value": "Furnished",
+            "type": "normal",
+            "fieldName": "Furnished_RealEstate",
+            "reporting_value_label": "Furnished",
+            "value_id": 4727
+          }
+        ]
+      }
+    ],
+    "facets": [
+      {
+        "fieldName": "Floors",
+        "value": "Ground Floor"
+      },
+      {
+        "fieldName": "Surface",
+        "value": null
+      },
+      {
+        "fieldName": "Furnished_RealEstate",
+        "value": "Furnished"
+      }
+    ],
+    "feature_groups": [
+      {
+        "title": "Amenities",
+        "tabs": [
+          {
+            "title": "Additional (5)",
+            "items": [
+              "Security",
+              "Garage Parking",
+              "Staircase"
+            ]
+          }
+        ]
+      }
+    ],
+    "ai_tags": [
+      "Section: Real Estate",
+      "Type: Commercial Office",
+      "Listing Type: Rent"
+    ],
+    "media_counts": {
+      "imagesCount": 3,
+      "videosCount": 0,
+      "360Count": 0
+    },
+    "media": [
+      {
+        "id": 1389252291,
+        "uri": "b7/91/b791e031a2f90a24e4310e47ac15d2db7af599a6b073b24bebdda19fb46e58f8.jpg",
+        "thumbnailUri": null,
+        "mimeType": "image/jpeg",
+        "is360": false,
+        "isReels": false,
+        "isFloorPlan": false,
+        "originalFileName": null,
+        "url": "https://opensooq-imagesv2.os-cdn.com/previews/1024x0/b7/91/b791e031a2f90a24e4310e47ac15d2db7af599a6b073b24bebdda19fb46e58f8.jpg.jpg",
+        "thumbnail_url": null
+      }
+    ],
+    "badges": {
+      "isVip": null,
+      "isTurbo": {
+        "icon": null,
+        "label": "Promoted Turbo"
+      },
+      "hasDeliveryService": null,
+      "canExport": null,
+      "isPremium": null,
+      "isBumpup": null
+    },
+    "reviews": {
+      "scores": 4.9,
+      "count": 5,
+      "text": "5 Reviews"
+    },
+    "job": null,
+    "cv": null,
+    "listing_status": "featured_turbo",
+    "services": [
+      "Turbo"
+    ],
+    "current_paid_feature": "293",
+    "user_target_type": "free",
+    "listing_audience": null,
+    "favorites_count": "88",
+    "listings_count": 0,
+    "breadcrumbs": [],
+    "archive": null
+  }
+}

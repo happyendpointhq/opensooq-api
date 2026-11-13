@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 12,
+      "name": "الأردن",
+      "name_english": "Jordan",
+      "name_kurdish": "ئوردن",
+      "capital_city_id": 59,
+      "abbreviation": "jo",
+      "iso_currency": "JOD",
+      "currency": "دينار",
+      "price_format_character": ",",
+      "facebook_url": "https://facebook.com/OpenSooq.Jordan",
+      "twitter_url": "https://twitter.com/OpenSooqJordan",
+      "phone_code": 962,
+      "phone_label": "رقم الموبايل",
+      "order": 1,
+      "order_en": 1,
+      "order_ku": 1,
+      "googleplus_url": "https://plus.google.com/u/0/b/111112876024164995052/111112876024164995052",
+      "icon": "https://opensooqui2.os-cdn.com/mobileV2/icons/medium/CircularFlags/jo.png",
+      "currency_en": "JOD",
+      "currency_ar": "دينار",
+      "posts_limit": 20,
+      "nationality_ar": "أردني",
+      "nationality_en": "Jordanian",
+      "nationality_ku": "ئوردن",
+      "phoneExample": "7XXXXXXXX",
+      "instagram_url": "https://instagram.com/opensooq.jordan",
+      "banks": [],
+      "has_sales": true,
+      "payment_contact": {},
+      "contact_info": {
+        "os_phone_number": "0790180000",
+        "location": {
+          "label_ar": "شارع مكة، أبراج الحجاز، رقم المبنى 158، الطابق السابع، المكتب 701، عمّان، المملكة الأردنية الهاشمية",
+          "label_en": "Mecca Street, Al Hijaaz Tower, Building 158, 7th Floor, Office 701, Amman, Hashemite Kingdom of Jordan"
+        }
+      },
+      "name_arabic": "الأردن",
+      "default_currency": 10,
+      "currencies": [
+        {
+          "id": 10,
+          "full_name_ar": "دينار أردني",
+          "full_name_en": "Jordanian Dinar",
+          "shorthand_ar": "دينار ",
+          "shorthand_en": "JOD"
+        }
+      ],
+      "phone_size_min": 6,
+      "phone_size_max": 10,
+      "squareIcon": "https://opensooqui-new.s3.amazonaws.com/api/apiV/{platform}/{size}/flags/jo.png",
+      "square_icon_url": "https://opensooqui-new.s3.amazonaws.com/api/apiV/android/xxh/flags/jo.png",
+      "searchable_text": "الاردن jordan"
+    }
+  ]
+}

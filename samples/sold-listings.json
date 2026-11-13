@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "data": {
+    "total": 10192,
+    "count_label": "10,192",
+    "page": 1,
+    "per_page": 30,
+    "pages": 340,
+    "listings": [
+      {
+        "id": 287231412,
+        "cat1_code": "Autos",
+        "cat1_label": "Autos",
+        "cat1_uri": "سيارات-ومركبات",
+        "cat2_uri": "سيارات-للبيع",
+        "cat2_code": "CarsForSale",
+        "cat2_label": "Cars For Sale",
+        "city_id": "59",
+        "city_code": "59",
+        "city_label": "Amman",
+        "city_reporting": "Amman",
+        "nhood_id": "21828",
+        "nhood_code": "21828",
+        "nhood_label": "Marka Al Shamaliya",
+        "nhood_reporting": "Marka Al Shamaliya",
+        "user_target_type": "free",
+        "image_uri": "dd/98/dd987f1c3c0b031c0098e74728fed6b00aca3d053f8af2e997d3241b497e5cac.jpg",
+        "images": [
+          "/previews/{size}/dd/98/dd987f1c3c0b031c0098e74728fed6b00aca3d053f8af2e997d3241b497e5cac.jpg.jpg",
+          "/previews/{size}/dc/76/dc761e665e71fbf6e4a5b4c4e309b0695b0a6764c950f22e7be3a3e68b934af6.jpg.jpg"
+        ],
+        "image_count": 16,
+        "title": "تويوتا يارس 2010",
+        "price_amount": "4,650 JOD",
+        "price_currency_iso": "JOD",
+        "posted_at": "16-09-2026",
+        "expired_at": "36 minutes ago",
+        "highlights": "",
+        "highlightsObject": {
+          "ConditionUsed": [
+            {
+              "id": 4643,
+              "field_id": 83,
+              "value": "Used",
+              "label": "Used",
+              "option_img": null
+            }
+          ],
+          "car_make": [
+            {
+              "id": 24985,
+              "field_id": 875,
+              "value": "Toyota",
+              "label": "Toyota",
+              "option_img": "https://opensooqui2.os-cdn.com/api/apiV/android/xh/cp/field_1450113000.png"
+            }
+          ],
+          "car_model": [
+            {
+              "id": 27959,
+              "field_id": 877,
+              "value": "Yaris",
+              "label": "Yaris",
+              "option_img": null
+            }
+          ],
+          "car_trim": [
+            {
+              "id": 36519,
+              "field_id": 879,
+              "value": "Yaris GR",
+              "label": "GR",
+              "option_img": null
+            }
+          ],
+          "Car_Year": [
+            {
+              "id": 2345,
+              "field_id": 9,
+              "value": "2010",
+              "label": "2010",
+              "option_img": null
+            }
+          ],
+          "Kilometers_Cars": [
+            {
+              "id": 4639,
+              "field_id": 81,
+              "value": "200000",
+              "label": "+200,000",
+              "option_img": null
+            }
+          ],
+          "Cars_body_types": [
+            {
+              "id": 7696,
+              "field_id": 346,
+              "value": "HatchBack",
+              "label": "HatchBack",
+              "option_img": "https://opensooqui2.os-cdn.com/api/apiV/android/xh/cp/HatchBack_7696.png"
+            }
+          ]
+        },
+        "units_obj": {},
+        "cps": [
+          "Used ",
+          "Toyota "
+        ],
+        "has_phone": 1,
+        "has_video": 0,
+        "has_360": 0,
+        "has_reels": 0,
+        "has_youtube": 0,
+        "post_badges": [],
+        "starCps": [
+          {
+            "label": "2010",
+            "icon": "https://opensooqui2.os-cdn.com/api/apiV/android/{size}/icons/star_cps/year.webp",
+            "icon_url": "https://opensooqui2.os-cdn.com/api/apiV/android/xxh/icons/star_cps/year.webp"
+          },
+          {
+            "label": "Toyota",
+            "icon": "https://opensooqui2.os-cdn.com/api/apiV/android/{size}/icons/star_cps/make_mode_trim.webp",
+            "icon_url": "https://opensooqui2.os-cdn.com/api/apiV/android/xxh/icons/star_cps/make_mode_trim.webp"
+          }
+        ],
+        "is_active": true,
+        "masked_description": "تويوتا يارس 2010 GR • سعة المحرك: 1000cc • جير عادي • فحص كامل • اقتصادية جدًا، بتوصل تقريبًا 350 كم بالتنكة • ترخيص سنة كاملة الص …",
+        "subtitle": "2010 Toyota Yaris GR",
+        "post_url": "/search/287231412",
+        "listing_status": "posted",
+        "currentPaidFeature": "NA",
+        "listing_audience": null,
+        "inserted_date": "2026-09-16",
+        "verification_tag": null,
+        "listing_url": "https://jo.opensooq.com/en/search/287231412",
+        "image_urls": [
+          "https://opensooq-imagesv2.os-cdn.com/previews/1024x0/dd/98/dd987f1c3c0b031c0098e74728fed6b00aca3d053f8af2e997d3241b497e5cac.jpg.jpg",
+          "https://opensooq-imagesv2.os-cdn.com/previews/1024x0/dc/76/dc761e665e71fbf6e4a5b4c4e309b0695b0a6764c950f22e7be3a3e68b934af6.jpg.jpg"
+        ],
+        "main_image_url": "https://opensooq-imagesv2.os-cdn.com/previews/1024x0/dd/98/dd987f1c3c0b031c0098e74728fed6b00aca3d053f8af2e997d3241b497e5cac.jpg.jpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "success": true,
+  "data": {
+    "total": 1830,
+    "count_label": "1,830",
+    "currency": "JOD",
+    "minimum_price": "7,500 JOD",
+    "maximum_price": "31,709 JOD",
+    "top_models": [
+      "Toyota Camry",
+      "Toyota Prado"
+    ],
+    "condition_new_count": 92,
+    "seo_data": {
+      "cheapest": {
+        "val": 27857,
+        "count": 12,
+        "min_price": 2114.761,
+        "max_price": 3510.5036,
+        "make": "Toyota",
+        "model": "Corona",
+        "city": "",
+        "year": "",
+        "price": "1,500 JOD",
+        "link": "/en/cars/cars-for-sale/toyota/corona"
+      },
+      "table_data": [
+        {
+          "id": 27841,
+          "label": "Toyota Camry ",
+          "min_price": "8,000 JOD",
+          "max_price": "21,820 JOD",
+          "avg_price": "NaN JOD",
+          "link": "/en/cars/cars-for-sale/toyota/camry"
+        },
+        {
+          "id": 27907,
+          "label": "Toyota Prius ",
+          "min_price": "7,390 JOD",
+          "max_price": "13,285 JOD",
+          "avg_price": "NaN JOD",
+          "link": "/en/cars/cars-for-sale/toyota/prius"
+        }
+      ],
+      "description_data": [
+        {
+          "label": "Hyundai",
+          "price": "2,813-13,500 JOD"
+        },
+        {
+          "label": "Kia",
+          "price": "2,765-14,500 JOD"
+        }
+      ],
+      "top_brands": [],
+      "fields": {},
+      "table_average_price": [],
+      "l1_city_ids": [
+        {
+          "label": "Amman"
+        },
+        {
+          "label": "Zarqa"
+        }
+      ]
+    }
+  }
+}
